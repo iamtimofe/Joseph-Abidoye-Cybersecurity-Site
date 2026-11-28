@@ -1892,7 +1892,7 @@
             <a class="btn btn-ghost" href="#contact">Contact Me</a>
           </div>
           <div class="stat-row">
-            <div class="stat"><b>12</b><span>Projects Logged</span></div>
+            <div class="stat"><b>14</b><span>Projects Logged</span></div>
             <div class="stat"><b>7</b><span>Security Domains</span></div>
             <div class="stat"><b>NG</b><span>Based In</span></div>
             <div class="stat"><b>Nov '26</b><span>Diploma Earned</span></div>
@@ -1923,7 +1923,7 @@
           <span class="section-eyebrow">Portfolio</span>
           <h2>Projects &amp; Labs</h2>
           <p>
-            Twelve hands-on engagements across cloud, SIEM, networking, web
+            Fourteen hands-on engagements across cloud, SIEM, networking, web
             security, OSINT, and GRC, each documented as a structured report.
           </p>
         </div>
@@ -1959,6 +1959,167 @@
 
           <div class="proj-slider" id="projSlider">
             <div class="proj-grid" id="projGrid">
+          <div class="proj-card" data-cat="grc">
+            <div class="proj-top">
+              <span class="proj-id">GRC-2026-003</span>
+              <span
+                class="proj-cat"
+                style="background: var(--amber-soft); color: var(--amber)"
+                >Cloud Compliance / Capstone</span
+              >
+            </div>
+            <h4>NDPR Compliance, ISO 27001 &amp; AWS Shared Responsibility</h4>
+            <p class="proj-desc">
+              Semester 4 capstone: secured a fictional Nigerian fintech's move to hybrid AWS by mapping ISO 27001 controls to NDPR requirements and splitting cloud security duties between AWS and the company.
+            </p>
+            <div class="proj-actions">
+              <button class="proj-toggle" onclick="toggleProj(this)">
+                Details
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <a
+                class="proj-link"
+                href="https://github.com/iamtimofe/Joseph-Abidoye-Cybersecurity-Portfolio/blob/main/GRC/TSecurePay-NDPR-ISO27001-AWS/README.md"
+                target="_blank"
+                rel="noopener"
+                >View report <span class="arrow">→</span></a
+              >
+            </div>
+            <div class="proj-details">
+              <div class="detail-field">
+                <span class="detail-label">Goal</span>
+                <p>
+                  Keep customer and payment data confidential, accurate, and available before, during, and after an on-prem to AWS migration, in line with Nigeria's data protection rules.
+                </p>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">Tools &amp; Frameworks</span>
+                <p>
+                  ISO 27001:2022 Annex A, NDPR, AWS Shared Responsibility Model, AWS IAM, AWS KMS, TLS
+                </p>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">What I Did</span>
+                <ul>
+                  <li>
+                    Mapped ISO 27001 A.5.15 (Access Control) to the NDPR's unauthorised-access requirement using RBAC, MFA, access reviews, and AWS IAM
+                  </li>
+                  <li>
+                    Mapped A.8.24 (Cryptography) to NDPR secure storage, with KMS-managed encryption at rest, TLS in transit, and key rotation and monitoring
+                  </li>
+                  <li>
+                    Assigned five operational tasks (data centre security, EC2 OS hardening, hypervisor patching, IAM, drive disposal) to AWS or the customer, with a justification for each
+                  </li>
+                </ul>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">What I Learned</span>
+                <p>
+                  Moving to the cloud doesn't move compliance responsibility. AWS secures the infrastructure, but the company stays accountable for access to its customers' data and for encrypting it.
+                </p>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">Skills Improved</span>
+                <div class="skills-row">
+                  <span class="skill-chip">ISO 27001 control mapping</span>
+                  <span class="skill-chip">NDPR compliance</span>
+                  <span class="skill-chip">AWS IAM &amp; KMS</span>
+                  <span class="skill-chip">Shared responsibility</span>
+                  <span class="skill-chip">Cloud migration security</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card" data-cat="grc">
+            <div class="proj-top">
+              <span class="proj-id">GRC-2026-002</span>
+              <span
+                class="proj-cat"
+                style="background: var(--amber-soft); color: var(--amber)"
+                >IR / Compliance / Capstone</span
+              >
+            </div>
+            <h4>Ransomware Breach Response &amp; NDPA Regulatory Reporting</h4>
+            <p class="proj-desc">
+              Semester 4 capstone: wrote the full post-breach response for a fictional Nigerian digital insurer after an unpatched VPN compromise and ransomware attack exposed 500,000 customer records.
+            </p>
+            <div class="proj-actions">
+              <button class="proj-toggle" onclick="toggleProj(this)">
+                Details
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <a
+                class="proj-link"
+                href="https://github.com/iamtimofe/Joseph-Abidoye-Cybersecurity-Portfolio/blob/main/GRC/ShieldCover-Incident-Response-NDPA/README.md"
+                target="_blank"
+                rel="noopener"
+                >View report <span class="arrow">→</span></a
+              >
+            </div>
+            <div class="proj-details">
+              <div class="detail-field">
+                <span class="detail-label">Goal</span>
+                <p>
+                  Meet Nigeria Data Protection Act obligations after a major breach, set the company's position on ransom payments, and plan recovery and customer communication.
+                </p>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">Tools &amp; Frameworks</span>
+                <p>
+                  Nigeria Data Protection Act (NDPA), NDPC breach notification, Terrorism Act 2022, Money Laundering Act 2022, OFAC sanctions
+                </p>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">What I Did</span>
+                <ul>
+                  <li>
+                    Designed a five-step breach reporting process, from Day 0 containment and evidence preservation to 72-hour NDPC notification and customer notice
+                  </li>
+                  <li>
+                    Wrote an executive no-ransom policy covering legal exposure, Board oversight (4-hour briefing, 24-hour updates), and mandatory forensic preservation
+                  </li>
+                  <li>
+                    Built the CEO's 30-60-90 day remediation roadmap, from MFA and VPN patching to a Board-level cyber committee, with success measures
+                  </li>
+                  <li>
+                    Wrote a plain-language public advisory notice with practical steps for affected customers
+                  </li>
+                </ul>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">What I Learned</span>
+                <p>
+                  A breach response is judged as much by its communication and decision trail as by technical recovery. The 72-hour clock and a clear customer message limit the regulatory and reputational damage.
+                </p>
+              </div>
+              <div class="detail-field">
+                <span class="detail-label">Skills Improved</span>
+                <div class="skills-row">
+                  <span class="skill-chip">NDPA breach notification</span>
+                  <span class="skill-chip">Incident response planning</span>
+                  <span class="skill-chip">Ransomware policy</span>
+                  <span class="skill-chip">Board reporting</span>
+                  <span class="skill-chip">Crisis communication</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="proj-card" data-cat="grc">
             <div class="proj-top">
               <span class="proj-id">GRC-2026-001</span>
@@ -3239,6 +3400,8 @@
             <h4>Governance, Risk &amp; Compliance</h4>
             <ul>
               <li>PCI DSS readiness planning</li>
+              <li>NDPA / NDPR breach notification</li>
+              <li>ISO 27001 control mapping</li>
               <li>Project charters &amp; scope definition</li>
               <li>Risk registers &amp; mitigation planning</li>
               <li>Compliance-driven monitoring (FIM)</li>
@@ -3344,6 +3507,8 @@
             <div class="skill-tags">
               <span class="skill-tag">PCI DSS</span
               ><span class="skill-tag">ISO 27001</span
+              ><span class="skill-tag">NDPA / NDPR</span
+              ><span class="skill-tag">AWS Shared Responsibility</span
               ><span class="skill-tag">NIST CSF</span
               ><span class="skill-tag">Risk Assessment</span
               ><span class="skill-tag">Policy Development</span
